@@ -6,5 +6,10 @@ public class Sample {
 		System.out.println("Code1");
 
 	}
+	
+	private void amuthaCoding() {
+		System.out.println("AMutha coding");
+
+	}
 
 }
