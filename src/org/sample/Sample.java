@@ -7,9 +7,13 @@ public class Sample {
 
 	}
 	
-	private void amuthaCoding() {
-		System.out.println("AMutha coding");
+	private void saranyaCoding() {
+		System.out.println("SaranyaCoding");
 
 	}
+	
+	
+	
+	
 
 }
